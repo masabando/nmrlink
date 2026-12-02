@@ -11,7 +11,8 @@ export default function Home() {
         <div className="space-y-5">
           <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">NMR装置を、<br />ブラウザから。</h1>
           <p className="max-w-2xl text-base-content/75">
-            NMRLinkは、<a className="link" href="https://researchmap.jp/kondo_yasushi">近藤 康 (近畿大学)</a> が開発を進めてきた学生実験用のNMR装置を制御するJavaScriptライブラリです。
+            NMRLinkは、<a className="link" href="https://researchmap.jp/kondo_yasushi">近藤 康（近畿大学）</a>が開発を進めてきた学生実験用NMR装置に対応するJavaScriptライブラリです。
+            装置制御とデータ解析をWebブラウザから行えるよう、坂東将光（近畿大学工業高等専門学校）が開発しています。
             Web Serial APIを使い、接続から測定、FID・FFTの表示までを扱えます。
           </p>
           <div className="flex flex-wrap items-center gap-2" aria-label="パッケージと開発状況">

@@ -13,8 +13,9 @@ export default function Home() {
         <div className="space-y-5">
           <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">Control NMR.<br />From your browser.</h1>
           <p className="max-w-2xl text-base-content/75">
-            NMRLink is a JavaScript library for controlling the educational NMR apparatus developed by{' '}
+            NMRLink is a JavaScript library for the educational NMR apparatus developed by{' '}
             <a className="link" href="https://researchmap.jp/kondo_yasushi">Yasushi Kondo (Kindai University)</a>.
+            The library is developed by Masamitsu Bando (Kindai University Technical College) to enable instrument control and data analysis from a web browser.
             It uses the Web Serial API to connect, acquire measurements, and display FID signals and FFT spectra.
           </p>
           <div className="flex flex-wrap items-center gap-2" aria-label="Package and development status">
